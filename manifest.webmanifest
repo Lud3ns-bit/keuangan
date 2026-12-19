@@ -1,0 +1,21 @@
+{
+  "id": "/keuangan/",
+  "name": "Kas Rapi — Keuangan Pribadi & Bendahara",
+  "short_name": "Kas Rapi",
+  "description": "Aplikasi pencatatan keuangan pribadi dan bendahara.",
+  "lang": "id",
+  "start_url": "/keuangan/",
+  "scope": "/keuangan/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f8f4",
+  "theme_color": "#143524",
+  "icons": [
+    {
+      "src": "/keuangan/ikon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
