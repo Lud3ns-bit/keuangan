@@ -8,6 +8,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#143524">
+<link rel="manifest" href="/keuangan/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Kas Rapi">
 <title>Keuangan Pribadi &amp; Bendahara</title>
 <link rel="icon" href="ikon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -112,6 +116,15 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div id="cetak" class="cetak" aria-hidden="true"></div>
 <script src="app.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/keuangan/sw.js").catch((error) => {
+      console.error("Pendaftaran service worker gagal:", error);
+    });
+  });
+}
+</script>
   <p class="kredit-maliki" style="margin:24px auto 112px;padding:0 16px;text-align:center;font:12px/1.5 system-ui,sans-serif;opacity:.7">Template oleh <a href="https://malikisaputra.biz.id" target="_blank" rel="noopener" style="color:inherit">@malikisaputra</a></p>
 </body>
 </html>
